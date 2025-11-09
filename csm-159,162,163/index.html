@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cloud Marketplace Explorer</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 3v26M3 16h26M8.5 8.5l19 19M23.5 8.5l-19 19"/>
+                    </svg>
+                    <h1>CloudHub</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#explore" class="nav-link active" data-section="explore">Explore</a>
+                    <a href="#favorites" class="nav-link" data-section="favorites">Favorites</a>
+                    <a href="#about" class="nav-link" data-section="about">About</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Explore Section -->
+        <section id="explore" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <h2>Discover Cloud Services</h2>
+                    <p>Explore the best cloud marketplaces and services from leading providers</p>
+                </div>
+
+                <div class="filters">
+                    <input type="text" id="searchInput" class="search-box" placeholder="Search services..." />
+                    <select id="categoryFilter" class="filter-select">
+                        <option value="">All Categories</option>
+                        <option value="compute">Compute</option>
+                        <option value="database">Database</option>
+                        <option value="analytics">Analytics</option>
+                        <option value="ai-ml">AI & Machine Learning</option>
+                        <option value="storage">Storage</option>
+                        <option value="networking">Networking</option>
+                    </select>
+                    <select id="providerFilter" class="filter-select">
+                        <option value="">All Providers</option>
+                        <option value="AWS">AWS</option>
+                        <option value="Azure">Azure</option>
+                        <option value="GCP">Google Cloud</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div id="servicesList" class="services-grid">
+                    <!-- Services will be populated here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Favorites Section -->
+        <section id="favorites" class="section">
+            <div class="container">
+                <h2>My Favorites</h2>
+                <div id="favoritesList" class="services-grid">
+                    <!-- Favorites will be populated here -->
+                </div>
+                <div id="noFavorites" class="empty-state">
+                    <p>No favorites yet. Add services from the Explore section!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About CloudHub</h2>
+                <div class="about-content">
+                    <p>CloudHub is your gateway to exploring cloud marketplaces from major providers including AWS, Microsoft Azure, and Google Cloud Platform.</p>
+                    <p>Our platform helps you discover, compare, and save your favorite cloud services all in one place.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <h3>Search & Filter</h3>
+                            <p>Easily find services by category, provider, or keywords</p>
+                        </div>
+                        <div class="feature">
+                            <h3>Save Favorites</h3>
+                            <p>Bookmark services you're interested in for later review</p>
+                        </div>
+                        <div class="feature">
+                            <h3>Compare Options</h3>
+                            <p>View detailed information about each service offering</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Service Detail Modal -->
+    <div id="serviceModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div id="modalBody">
+                <!-- Service details will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CloudHub. Explore cloud services with ease.</p>
+        </div>
+    </footer>
+
+    <script src="/src/app.js"></script>
+</body>
+</html>
